@@ -1,0 +1,1 @@
+[Configuring parser behavior](https://github.com/rickyah/ini-parser/wiki/Configuring-parser-behavior)
